@@ -58,7 +58,7 @@ jobs:
         done
         echo "::warning::Preview not reachable after 10 minutes"
     - name: Comment preview link
-      uses: marocchino/sticky-pull-request-comment@v3
+      uses: marocchino/sticky-pull-request-comment@v4
       with:
         header: preview
         message: |
@@ -83,7 +83,7 @@ jobs:
           git push
         fi
     - name: Update comment
-      uses: marocchino/sticky-pull-request-comment@v3
+      uses: marocchino/sticky-pull-request-comment@v4
       with:
         header: preview
         message: |
